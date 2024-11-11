@@ -26,3 +26,6 @@ Encore des tentatives, mais finalement, c'est impossible et physio.
 
 * 11/11
 Écriture du Journal de Bord.
+
+# Fin du projet
+Le 11 novembre est la fin du projet. Le build pour mobile est impossible à cause des technologies utilisée pour ce projet.
